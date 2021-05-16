@@ -1,7 +1,6 @@
 //Problem 13: This function finds the sum of one hundred 50-digit numbers. Answer is first 10-digits of the sum.
 
 #include "bigInt.h"
-#include <iostream>
 
 //This only returns first 10 digits of the sum.
 BigInt problem_13(){
@@ -109,7 +108,8 @@ BigInt problem_13(){
     };
     
     BigInt sum;
-    for(BigInt x: numbers){
+    for (BigInt x: numbers)
+    {
         sum += x;
     }
     return sum;
